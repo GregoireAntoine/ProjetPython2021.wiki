@@ -2,9 +2,11 @@
 
 ![Calendrier](https://github.com/GregoireAntoine/ProjetPython2021/blob/main/Image/Calendrier-mensuel-organisation.jpg)
 
-Aymeric Ponjée
+Aymeric Ponjée HE201490
 
-Grégoire Antoine
+Grégoire Antoine HE201703
+
+2TL1-3
 
 30/11/2021
 
